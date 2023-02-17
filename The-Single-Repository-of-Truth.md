@@ -9,4 +9,4 @@ Nos enfocamos en crear un ambiente de trabajo saludable en el que los trabajos y
 
 ## IMAGEN Y LOGO
 
-![PentaTech](https://user-images.githubusercontent.com/90867403/219814149-b91a5a2d-4bc5-4f1f-81a8-b2f0f27dba0e.png)
+<img src="https://user-images.githubusercontent.com/90867403/219814149-b91a5a2d-4bc5-4f1f-81a8-b2f0f27dba0e.png" width="200" height="200" />
