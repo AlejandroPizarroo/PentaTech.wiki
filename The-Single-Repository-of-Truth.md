@@ -7,6 +7,6 @@ Somos una empresa especializada en el desarrollo de software con lenguajes como 
 ## VALORES
 Nos enfocamos en crear un ambiente de trabajo saludable en el que los trabajos y responsabilidades se dividan equitativamente a través del respeto, compromiso, solidaridad, honestidad e integridad.
 
-## IMAGEN Y LOGO
+## NOMBRE E IMAGEN
 
 <img src="https://user-images.githubusercontent.com/90867403/219814149-b91a5a2d-4bc5-4f1f-81a8-b2f0f27dba0e.png" width="400" height="400" />
